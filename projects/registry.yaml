@@ -1,5 +1,6 @@
 # Registry of projects and their repositories.
 # Keep this file aligned with the project sections in the root README.md.
+# Only list repositories that actually exist; use planned_components for TBD items.
 
 owner: NghiaLio
 
@@ -15,21 +16,101 @@ projects:
     name: mPOS
     category: product
     status: active
-    description: Point-of-sale application and device integrations.
+    description: Point-of-sale and payment application with IoT hardware integrations.
     topics: [project-mpos]
     repositories:
-      - name: mpos-mobile
+      - name: PosApp-v2
         role: mobile
-        stack: [flutter]
-      - name: mpos-backend
+        visibility: private
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/PosApp-v2
+      - name: PosApp-v2-Server
         role: backend
+        visibility: private
+        stack: [go]
+        url: https://github.com/NghiaLio/PosApp-v2-Server
+    planned_components: [web, infrastructure]
+
+  - id: ticketshell
+    name: TicketShell
+    category: product
+    status: active
+    description: Ticketing application with eKYC verification workflows.
+    topics: [project-ticketshell]
+    repositories:
+      - name: TicketShell
+        role: mobile
+        visibility: private
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/TicketShell
+      - name: Kryton_server
+        role: backend
+        visibility: private
         stack: [to-be-confirmed]
-      - name: mpos-web
+        url: https://github.com/NghiaLio/Kryton_server
+
+  - id: financy-app
+    name: Financy App
+    category: product
+    status: active
+    description: Personal expense-tracking mobile app and Go backend.
+    topics: [project-financy-app]
+    repositories:
+      - name: Financy_app
+        role: mobile
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/Financy_app
+      - name: Backend-Financy-App-New
+        role: backend
+        visibility: private
+        stack: [go]
+        url: https://github.com/NghiaLio/Backend-Financy-App-New
+
+  - id: vocabulary-app
+    name: Vocabulary App
+    category: product
+    status: planning
+    description: Personal vocabulary learning with dictionary lookup and spaced repetition.
+    topics: [project-vocabulary-app]
+    repositories:
+      - name: learning_english
         role: web
-        stack: [nextjs]
-      - name: mpos-infrastructure
-        role: infrastructure
-        stack: [docker, deployment]
+        visibility: public
+        stack: [typescript]
+        url: https://github.com/NghiaLio/learning_english
+      - name: Dictionary-app
+        role: mobile
+        visibility: public
+        stack: [kotlin]
+        url: https://github.com/NghiaLio/Dictionary-app
+    planned_components: [backend]
+
+  - id: billiard-club-v2
+    name: Billiard Club v2
+    category: product
+    status: paused
+    description: Cross-platform desktop management app for billiard clubs.
+    topics: [project-billiard-club]
+    repositories:
+      - name: billiard_club_v2
+        role: desktop
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/billiard_club_v2
+
+  - id: policies-website
+    name: Policies Website
+    category: product
+    status: active
+    description: Privacy policy web pages for published applications.
+    topics: [project-policies-website]
+    repositories:
+      - name: policies_website
+        role: web
+        visibility: public
+        stack: [javascript]
+        url: https://github.com/NghiaLio/policies_website
 
   - id: smartcard
     name: SmartCard
@@ -38,42 +119,127 @@ projects:
     description: Smart Campus Card with a virtual Java Card simulator.
     topics: [project-smartcard]
     repositories:
-      - name: smartcard-mobile
+      - name: Student_Card_Mobile
         role: mobile
-        stack: [flutter]
-      - name: smartcard-web
-        role: web
-        stack: [nextjs]
-      - name: smartcard-backend
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/Student_Card_Mobile
+    planned_components: [web, backend, simulator, infrastructure]
+
+  - id: quiz-system
+    name: Quiz System
+    category: academic
+    status: paused
+    description: Online multiple-choice examination system.
+    topics: [project-quiz-system]
+    repositories:
+      - name: Backend-Quiz-
         role: backend
-        stack: [nodejs-or-golang, postgresql]
-      - name: smartcard-simulator
-        role: simulator
-        stack: [java, javacard]
-      - name: smartcard-infrastructure
-        role: infrastructure
-        stack: [docker, deployment]
+        visibility: private
+        stack: [java]
+        url: https://github.com/NghiaLio/Backend-Quiz-
+      - name: Fron
+        role: web
+        visibility: private
+        stack: [javascript]
+        url: https://github.com/NghiaLio/Fron
+
+  - id: gpa-calculator
+    name: GPA Calculator
+    category: academic
+    status: paused
+    description: Web application for calculating student GPA.
+    topics: [project-gpa-calculator]
+    repositories:
+      - name: GPA-Calculator
+        role: web
+        visibility: public
+        stack: [javascript]
+        url: https://github.com/NghiaLio/GPA-Calculator
 
   - id: nfc-cccd-sdk
     name: NFC CCCD SDK
     category: research
     status: planning
-    description: Cross-platform SDK exploration for NFC identity-card reading.
+    description: Cross-platform SDK exploration for NFC identity-card (CCCD) reading.
     topics: [project-nfc-cccd-sdk]
-    repositories: []
+    repositories:
+      - name: NFC_CCCD_Reader
+        role: mobile
+        visibility: private
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/NFC_CCCD_Reader
+    planned_components: [android-native, ios-native]
 
-  - id: vocabulary-app
-    name: Vocabulary App
-    category: product
-    status: planning
-    description: Personal vocabulary learning with spaced repetition.
-    topics: [project-vocabulary-app]
-    repositories: []
+  - id: smarthome-iot
+    name: SmartHome IoT
+    category: research
+    status: paused
+    description: ESP-IDF hardware firmware and Flutter mobile controller.
+    topics: [project-smarthome-iot]
+    repositories:
+      - name: IOT-SMARTHOME
+        role: firmware
+        visibility: public
+        stack: [c, esp-idf]
+        url: https://github.com/NghiaLio/IOT-SMARTHOME
+      - name: Mobile-IOT-SmartHome
+        role: mobile
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/Mobile-IOT-SmartHome
+
+  - id: esp32-led-embedded
+    name: ESP32 LED & Embedded
+    category: research
+    status: paused
+    description: ESP32 LED mode control firmware, web UI, and Python embedded service.
+    topics: [project-esp32-led]
+    repositories:
+      - name: esp-idf-led-mode-control
+        role: firmware
+        visibility: public
+        stack: [c, esp-idf]
+        url: https://github.com/NghiaLio/esp-idf-led-mode-control
+      - name: App-control-led-mode-esp32
+        role: web
+        visibility: private
+        stack: [html]
+        url: https://github.com/NghiaLio/App-control-led-mode-esp32
+      - name: Embeded-Service
+        role: service
+        visibility: private
+        stack: [python]
+        url: https://github.com/NghiaLio/Embeded-Service
 
   - id: unity-fighting-game
     name: Unity Fighting Game
     category: experiment
     status: learning
-    description: 2D fighting game learning project.
+    description: 2D fighting game learning project in Unity.
     topics: [project-unity-fighting-game]
     repositories: []
+    planned_components: [game]
+
+  - id: 2d-games-prototypes
+    name: 2D Games & Prototypes
+    category: experiment
+    status: learning
+    description: 2D game experiments with Flutter Flame and Android Java.
+    topics: [project-2d-games]
+    repositories:
+      - name: fighting_game
+        role: game
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/fighting_game
+      - name: Game_2D_Flutter
+        role: game
+        visibility: private
+        stack: [dart, flutter-flame]
+        url: https://github.com/NghiaLio/Game_2D_Flutter
+      - name: Roge_box_android_studio
+        role: game
+        visibility: public
+        stack: [java, android]
+        url: https://github.com/NghiaLio/Roge_box_android_studio
