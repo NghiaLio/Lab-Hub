@@ -243,3 +243,46 @@ projects:
         visibility: public
         stack: [java, android]
         url: https://github.com/NghiaLio/Roge_box_android_studio
+
+  - id: other-learning-apps
+    name: Other Learning Apps
+    category: experiment
+    status: learning
+    description: Small practice apps and system programming exercises.
+    topics: [learning, practice]
+    repositories:
+      - name: Todo-list-Sport
+        role: mobile
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/Todo-list-Sport
+      - name: Animal-todo-healthcare
+        role: mobile
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/Animal-todo-healthcare
+      - name: edit-video-app
+        role: mobile
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/edit-video-app
+      - name: TRailer-movie
+        role: mobile
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/TRailer-movie
+      - name: Zipo-App
+        role: mobile
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/Zipo-App
+      - name: the-movie-app
+        role: mobile
+        visibility: public
+        stack: [dart, flutter]
+        url: https://github.com/NghiaLio/the-movie-app
+      - name: Driver
+        role: systems
+        visibility: public
+        stack: [c]
+        url: https://github.com/NghiaLio/Driver

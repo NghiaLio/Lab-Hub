@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab Hub — NghiaLio</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-top">
+        <div>
+          <div class="brand">
+            <span class="brand-dot"></span>
+            <h1>Lab Hub</h1>
+            <a id="owner-link" class="owner-badge" href="https://github.com/NghiaLio" target="_blank" rel="noreferrer">@NghiaLio</a>
+          </div>
+          <p class="subtitle">Personal engineering portfolio — discover, filter, and navigate all projects and repositories.</p>
+        </div>
+        <div class="header-actions">
+          <a class="btn btn-ghost" href="https://github.com/NghiaLio/Lab-Hub" target="_blank" rel="noreferrer">GitHub Repo</a>
+          <button id="theme-toggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">☀️ Light</button>
+        </div>
+      </div>
+
+      <div id="stats" class="stats-grid" aria-live="polite"></div>
+    </header>
+
+    <section class="controls" aria-label="Filters">
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input id="search-input" type="search" placeholder="Search projects, repos, stack (e.g. flutter, go, nfc, esp32)...  [/]" autocomplete="off" />
+        <button id="clear-filters" class="clear-btn" type="button" hidden>Reset</button>
+      </div>
+
+      <div class="filter-rows">
+        <div class="filter-group" id="category-filters" role="group" aria-label="Category filter">
+          <button class="pill active" data-category="all" type="button">All Categories</button>
+          <button class="pill" data-category="product" type="button">Products</button>
+          <button class="pill" data-category="academic" type="button">Academic</button>
+          <button class="pill" data-category="research" type="button">Research &amp; R&amp;D</button>
+          <button class="pill" data-category="experiment" type="button">Experiments &amp; Learning</button>
+          <button class="pill" data-category="archived" type="button">Archived</button>
+        </div>
+
+        <div class="filter-selects">
+          <select id="status-filter" aria-label="Status filter">
+            <option value="all">All Statuses</option>
+            <option value="active">🟢 Active</option>
+            <option value="planning">🟡 Planning</option>
+            <option value="paused">🔵 Paused</option>
+            <option value="learning">⚪ Learning</option>
+            <option value="archived">⚫ Archived</option>
+          </select>
+
+          <select id="visibility-filter" aria-label="Visibility filter">
+            <option value="all">All Visibility</option>
+            <option value="public">Public only</option>
+            <option value="private">Private only</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div id="results-meta" class="results-meta"></div>
+      <div id="projects-grid" class="projects-grid">
+        <div class="loading">Loading <code>projects/registry.yaml</code>...</div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>Source of truth: <a href="projects/registry.yaml">projects/registry.yaml</a></span>
+      <span>•</span>
+      <a href="standards/repository-standard.md">Repository Standard</a>
+      <span>•</span>
+      <a href="standards/git-workflow.md">Git Workflow</a>
+    </footer>
+  </div>
+</body>
+</html>
