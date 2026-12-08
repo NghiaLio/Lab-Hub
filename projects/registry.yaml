@@ -31,6 +31,19 @@ projects:
         url: https://github.com/NghiaLio/PosApp-v2-Server
     planned_components: [web, infrastructure]
 
+  - id: payment-gateway
+    name: Payment Gateway
+    category: product
+    status: active
+    description: Internal wallet & transaction service in Go (ledger, outbox, SePay deposits, multi-tenant).
+    topics: [project-payment-gateway, golang, postgresql]
+    repositories:
+      - name: Payment-Gateway
+        role: backend
+        visibility: private
+        stack: [go, postgresql, docker]
+        url: https://github.com/NghiaLio/Payment-Gateway
+
   - id: ticketshell
     name: TicketShell
     category: product

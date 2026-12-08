@@ -12,6 +12,7 @@
 | Project | Category | Status | Stack / Focus | Repositories |
 |---|---|---|---|---|
 | [mPOS](#mpos) | Product | 🟢 Active | Dart (Flutter) · Go · POS Hardware / IoT | 2 (`PosApp-v2`, `PosApp-v2-Server`) |
+| [Payment Gateway](#payment-gateway) | Product | 🟢 Active | Go · PostgreSQL · Docker | 1 (`Payment-Gateway`) |
 | [TicketShell](#ticketshell) | Product | 🟢 Active | Dart (Flutter) · Backend · eKYC | 2 (`TicketShell`, `Kryton_server`) |
 | [Financy App](#financy-app) | Product | 🟢 Active | Dart (Flutter) · Go · Personal Finance | 2 (`Financy_app`, `Backend-Financy-App-New`) |
 | [Vocabulary App](#vocabulary-app) | Product | 🟡 Planning | TypeScript · Kotlin · Spaced Repetition | 2 (`learning_english`, `Dictionary-app`) |
@@ -47,6 +48,16 @@ A point-of-sale and payment application integrating mobile workflows, backend se
 | Infrastructure | `TBD` | — | Deployment and environment configuration |
 
 **Current focus:** POS workflows, printer/IoT device integration, payment flows, and deployment architecture.
+
+### Payment Gateway
+
+Internal wallet and transaction service built with Go, PostgreSQL, double-entry ledger, outbox dispatcher, SePay deposits, and multi-tenant support.
+
+**Category:** Product · **Status:** 🟢 Active · **Stack:** Go, PostgreSQL, Docker
+
+| Component | Repository | Visibility | Description |
+|---|---|---|---|
+| Backend | [`Payment-Gateway`](https://github.com/NghiaLio/Payment-Gateway) | Private | Go transaction & wallet gateway service |
 
 ### TicketShell
 
