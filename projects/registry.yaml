@@ -1,0 +1,79 @@
+# Registry of projects and their repositories.
+# Keep this file aligned with the project sections in the root README.md.
+
+owner: YOUR_GITHUB_USERNAME
+
+status:
+  - active
+  - planning
+  - paused
+  - learning
+  - archived
+
+projects:
+  - id: mpos
+    name: mPOS
+    category: product
+    status: active
+    description: Point-of-sale application and device integrations.
+    topics: [project-mpos]
+    repositories:
+      - name: mpos-mobile
+        role: mobile
+        stack: [flutter]
+      - name: mpos-backend
+        role: backend
+        stack: [to-be-confirmed]
+      - name: mpos-web
+        role: web
+        stack: [nextjs]
+      - name: mpos-infrastructure
+        role: infrastructure
+        stack: [docker, deployment]
+
+  - id: smartcard
+    name: SmartCard
+    category: academic
+    status: active
+    description: Smart Campus Card with a virtual Java Card simulator.
+    topics: [project-smartcard]
+    repositories:
+      - name: smartcard-mobile
+        role: mobile
+        stack: [flutter]
+      - name: smartcard-web
+        role: web
+        stack: [nextjs]
+      - name: smartcard-backend
+        role: backend
+        stack: [nodejs-or-golang, postgresql]
+      - name: smartcard-simulator
+        role: simulator
+        stack: [java, javacard]
+      - name: smartcard-infrastructure
+        role: infrastructure
+        stack: [docker, deployment]
+
+  - id: nfc-cccd-sdk
+    name: NFC CCCD SDK
+    category: research
+    status: planning
+    description: Cross-platform SDK exploration for NFC identity-card reading.
+    topics: [project-nfc-cccd-sdk]
+    repositories: []
+
+  - id: vocabulary-app
+    name: Vocabulary App
+    category: product
+    status: planning
+    description: Personal vocabulary learning with spaced repetition.
+    topics: [project-vocabulary-app]
+    repositories: []
+
+  - id: unity-fighting-game
+    name: Unity Fighting Game
+    category: experiment
+    status: learning
+    description: 2D fighting game learning project.
+    topics: [project-unity-fighting-game]
+    repositories: []
