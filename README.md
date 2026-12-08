@@ -263,6 +263,17 @@ The structured project inventory is maintained in [`projects/registry.yaml`](pro
 3. Use [`templates/project-section.md`](templates/project-section.md) whenever you start a new project.
 4. Add matching GitHub Topics to each repository.
 
+## Deploy to Firebase Hosting
+
+This is a static site, so Firebase Hosting serves the repository root directly; no build step is required.
+
+1. Install the [Firebase CLI](https://firebase.google.com/docs/cli): `npm install -g firebase-tools`.
+2. Sign in: `firebase login`.
+3. From the repository root, select the Firebase project: `firebase use --add`.
+4. Deploy Hosting: `firebase deploy --only hosting`.
+
+The Hosting configuration is in [`firebase.json`](firebase.json). The selected Firebase project is stored locally in `.firebaserc`; do not commit project-specific settings unless they are intended to be shared.
+
 ---
 
 *This repository is an index and documentation hub. Source code remains in each project's own repository.*
