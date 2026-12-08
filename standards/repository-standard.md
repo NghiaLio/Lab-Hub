@@ -33,7 +33,7 @@ Every repository README should explain:
 7. How to run tests.
 8. How to build or deploy.
 
-Add a link back to the relevant project section in `lab-hub`.
+Add a link back to the relevant project section in [`Lab-Hub`](https://github.com/NghiaLio/Lab-Hub).
 
 ## 4. Security
 
